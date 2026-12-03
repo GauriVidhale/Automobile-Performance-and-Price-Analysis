@@ -101,7 +101,4 @@ By combining KPIs, interactive filters, and multiple visualizations, the project
 ---
 ## Author
 
-**Nikita Das**
-
-- [GitHub](https://github.com/nikitadas286)
-- [LinkedIn](https://www.linkedin.com/in/nikita-laki-das-91786b2b3/)
+**Gauri Vidhale**
